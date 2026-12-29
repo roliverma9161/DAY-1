@@ -1,3 +1,14 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
 /* Card */
 .card{
   background-color: blue;
@@ -6,3 +17,11 @@
   padding: 20px;
 }
 /* Navbar */
+.navbar{
+  background-color: orange;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
