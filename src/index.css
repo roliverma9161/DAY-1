@@ -6,8 +6,7 @@
 }
 html,
 body{
-  height: 100%;
-  width: 100%;
+  background-color: #111;
 }
 /* Card */
 .card{
@@ -17,6 +16,7 @@ body{
   padding: 20px;
   text-align: center;
   width: 300px;
+  border-radius: 10px;
 }
 .card img{
   width: 140px;
@@ -27,12 +27,13 @@ body{
 .card p{
   margin:20px;
 }
-.crad button{
+.card button{
   background-color: white;
   color: black;
   border: none;
   border-radius: 5px;
   padding: 10px 20px;
+  margin-top: 10px;
 }
 /* Navbar */
 .navbar{
