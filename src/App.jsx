@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="parent"> 
       <Navbar/>
-      <Card /> 
+      <Card user='Roli'/> 
     </div>
   )
 }
