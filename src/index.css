@@ -11,10 +11,28 @@ body{
 }
 /* Card */
 .card{
-  background-color: blue;
-  border-radius: 10px;
+  background-color: rgb(0, 255, 136);
+  border: 1px solid white;
   margin: 20px;
   padding: 20px;
+  text-align: center;
+  width: 300px;
+}
+.card img{
+  width: 140px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.card p{
+  margin:20px;
+}
+.crad button{
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
 }
 /* Navbar */
 .navbar{
@@ -24,4 +42,8 @@ body{
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+.parent{
+  display: flex;
+  padding: 20px;
 }
