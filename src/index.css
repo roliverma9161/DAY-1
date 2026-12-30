@@ -6,7 +6,8 @@
 }
 html,
 body{
-  background-color: #111;
+  height: 100%;
+  width: 100%;
 }
 /* Card */
 .card{
