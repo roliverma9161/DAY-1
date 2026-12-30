@@ -4,8 +4,12 @@ import Navbar from './components/Navbar'
 function App() {
   return (
     <div className="parent"> 
-      <Navbar/>
+      <div className="card">
+        <div className="top">
+          <img src/>
+        </div>
       </div>
+    </div>
   )
 }
 
