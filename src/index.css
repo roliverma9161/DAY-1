@@ -64,6 +64,9 @@ body{
   background-color: #fff;
   border-radius: 30px;
   padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 .card .top{
   display: flex;
@@ -89,9 +92,22 @@ body{
   background-color: transparent;
   color: #b1b1b1;
 }
+.center{
+  background-color: red;
+}
+.center h3{
+  font-size: 18px;
+  font-weight: 400;
+}
+.center h3 span{
+  font-size: 10px;
+  font-weight: 400;
+  color: #8b8b8b;
+}
 .bottom{
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-top: 1px solid #b1b1b1;
+  padding-top: 15px;
 }
