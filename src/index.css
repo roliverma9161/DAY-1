@@ -56,6 +56,7 @@ body{
   padding: 30px;
   height: 100vh;
   width: 100%;
+  gap: 30px;
   background-color: #111;
 
 }
@@ -105,11 +106,12 @@ body{
 }
 .center h2{
   font-size: 20px;
+  font-weight: 600;
 }
 .center .tag{
   display: flex;
-  gap: 5px;
   margin-top: 10px;
+  gap: 5px;
 }
 .center .tag{
   font-size: 12px;
