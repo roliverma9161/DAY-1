@@ -2,7 +2,20 @@ import React from 'react'
 
 const User = () => {
 
-  const arr=[10,20,30];  
+  const arr=[
+    {
+      user: 'roli'
+    },
+    {
+      user: 'Vivek'
+    },
+    {
+      user: 'Kajal'
+    },
+  ];
+  arr.map(function(elem){
+    console.log(elem);
+  });
 
   return (
     <div className="parent">
