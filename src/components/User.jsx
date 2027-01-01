@@ -17,7 +17,7 @@ const User = () => {
     },
   ];
   arr.map(function(elem){
-    console.log(elem);
+    console.log(elem.age);
   });
 
   return (
