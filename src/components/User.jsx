@@ -9,7 +9,7 @@ const User = () => {
 
       {arr.map(function(elem){
 
-        return elem
+        return <h1>{elem/2}</h1>
     })}
     </div>
   )
