@@ -4,13 +4,16 @@ const User = () => {
 
   const arr=[
     {
-      user: 'roli'
+      user: 'roli',
+      age: 20
     },
     {
-      user: 'Vivek'
+      user: 'Vivek',
+      age: 21
     },
     {
-      user: 'Kajal'
+      user: 'Kajal',
+      age: 22
     },
   ];
   arr.map(function(elem){
