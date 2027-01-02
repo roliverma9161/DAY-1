@@ -3,27 +3,13 @@ import Card from './components/Card'
 import User from './components/User'
 function App() {
 
-  const arr=[
-    {
-      user:'roli',
-      age:20
-    },
-    {
-      user:'Vivek',
-      age:36
-    },
-    {
-      user:'Kajal',
-      age:30
-    }
-  ];
-
-  arr.map(function(elem){
-    console.log(elem.age);
-  })
+  const arr=[10,20,30];
 
   return (
-    <div className="parent"> 
+    <div className="parent">
+      {arr.map(function(elem){
+        return <User name={elem}/>
+      })}
     </div>
   )
 }
